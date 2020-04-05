@@ -12,11 +12,17 @@ C:\Users\(User Nmae)\AppData\Roaming\Adobe\After Effects\17.0\Scripts\ScriptUI P
 
 * AE_RemapExceed.jsx
 After Effectsを起動して「ウィンドウ」メニューからAE_RemapExceed.jsxを選んでください。  
-パネルが開くので適当なところに配置してください。 
+パネルが開くので適当なところに配置してください。  
+![ScreenClip00](https://user-images.githubusercontent.com/50650451/78471423-23dbc480-776c-11ea-9d6f-cc1dc2278630.png)  
 
 *  AE_RemapExceedの起動  
+「AE_Remap起動」ボタンでAE_RemapExceedを起動します。  
+適当にシートを打ちます。  
 
-* スクリプト  
+* セル情報の獲得  
+「セル情報獲得」ボタンでAE_Remapで打ち込んだ情報がAEに取り込まれます。  
+シート打ちされたセルレイヤのみがラジオボタンに表示されます。  
+  
 AE_RemapExceed.jsxを実行させ、獲得ボタンを押すとセルデータが読み込まれます。  
 ラジオボタンでセルレイヤを選び、適応でコマ打ちを反映させます。  
 
