@@ -8,14 +8,14 @@ For After Effects Timeremap support
 # Usage
 * スクリプトのインストール  
 C:\Users\(User Nmae)\AppData\Roaming\Adobe\After Effects\17.0\Scripts\ScriptUI Panels  
-へスクリプトのAE_RemapExceed.jsxとaeclip.exeをコピーしてください。  
-実行ファイルのAE_RemapExceed.exeはどこか適当なところへ  
-* シートを打つ　　
-AE_RemapExceed.exeで適当にシートを打ちます。  
-保存は今のところ昔通りですが、改定する予定です（まぁ昔のも読めるようにします）  
-* クリップボードへ  
-レイヤメニューの「セルデータをクリップボードへ」を実行します。  
-今回からすべてのセルレイヤをコピーしています。
+へスクリプトのAE_RemapExceed.jsxとAE_RemapExceed.exeとAE_RemapCall.exeの三つをコピーしてください。  
+
+* AE_RemapExceed.jsx
+After Effectsを起動して「ウィンドウ」メニューからAE_RemapExceed.jsxを選んでください。  
+パネルが開くので適当なところに配置してください。 
+
+*  AE_RemapExceedの起動  
+
 * スクリプト  
 AE_RemapExceed.jsxを実行させ、獲得ボタンを押すとセルデータが読み込まれます。  
 ラジオボタンでセルレイヤを選び、適応でコマ打ちを反映させます。  
