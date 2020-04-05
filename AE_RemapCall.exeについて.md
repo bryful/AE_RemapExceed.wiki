@@ -15,6 +15,10 @@ AE_RemapCall.exeはコンソールコマンドです。
   
 になります。
 
+このコマンドはC#のプロセス間通信を利用して実装しています。  
+[吟遊詩人の戯言　C#での自PC内プロセス間通信](http://gurizuri0505.halfmoon.jp/develop/csharp/processmessage)
+
+にあったコードをほぼそのまま使用しています。感謝です。
 
 
 
