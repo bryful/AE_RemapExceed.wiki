@@ -17,6 +17,7 @@ After Effectsを起動して「ウィンドウ」メニューからAE_RemapExcee
 
 *  AE_RemapExceedの起動  
 「AE_Remap起動」ボタンでAE_RemapExceedを起動します。  
+![ScreenClip2](https://user-images.githubusercontent.com/50650451/78471879-72d72900-776f-11ea-828e-3dd80b932b06.png)  
 適当にシートを打ちます。  
 打ち終わったら、シートデータは保存しておきます。  
 
